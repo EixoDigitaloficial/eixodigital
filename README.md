@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/EixoDigitaloficial/eixodigital/blob/main/logo.jpg?raw=true" width="300" alt="Eixo Digital Logo">
+  <img src="https://github.com/EixoDigitaloficial/eixodigital/blob/main/logo.png?raw=true" width="300" alt="Eixo Digital Logo">
 </p>
 
 <h1 align="center">Eixo Digital</h1>
